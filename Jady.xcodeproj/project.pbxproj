@@ -1,0 +1,482 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F8FF046448EBB975F84DA2F2 /* JadyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5811B221D19A18FCF3F63CE0 /* JadyApp.swift */; };
+		73EC906678F06B0611143396 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D40126822D0756BB2C22C0E3 /* Assets.xcassets */; };
+		CADEE777C2888D3953B338FF /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93BC1E687382744057E24FE9 /* Card.swift */; };
+		703DFFCBA0B0F62015C7419A /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A1F064E5E5DC70CDB124A35 /* Deck.swift */; };
+		B6682F161470D7614D4E7F10 /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14937A53AF016772BD6AB616 /* SampleData.swift */; };
+		99CAD8E02E6EA93513B3379C /* StudyDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D6D0F2A7D8270A639AE3CA5 /* StudyDay.swift */; };
+		ED643470998C15E5AF2BA60E /* StudySettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE241275438262C84A340675 /* StudySettings.swift */; };
+		E20ACAE8A991263C93B753E3 /* SRSEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2679A9E5EA39629C5EBD4A9 /* SRSEngine.swift */; };
+		F6F07B2839D93BAFEAFBF0E6 /* SRSSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9EB333E81103BD12D055CB7 /* SRSSession.swift */; };
+		25062A7941CA1E4916DB5E20 /* ImportParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A65C43039E06DFA9DBD6F6F6 /* ImportParser.swift */; };
+		0781B904A0BD4A8A41E2711C /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21A38D506AAFF3EE167B5511 /* SpeechService.swift */; };
+		91A6C6BA9B2EF7AABF5EC000 /* Appearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D2190A0A9A7BEF7D6655975 /* Appearance.swift */; };
+		1BCF6048F9EBCAAF971B521F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 769552F5C28D73628FB9ECFB /* Theme.swift */; };
+		C7E976D8DFE9C4884BA06850 /* Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17FCF187E56238044441D802 /* Helpers.swift */; };
+		CCDA8D3844E204DC1FE80005 /* AsteroidGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E60972804C022A4FA55FD16 /* AsteroidGame.swift */; };
+		DE3D09C5872323533E1F6029 /* AsteroidsGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB3F095A9F8E8FFD327EA037 /* AsteroidsGameView.swift */; };
+		4F1C30682CF738C77B4641EB /* CommonViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB17F578A2A216734ACA9195 /* CommonViews.swift */; };
+		DDB9985090F0D394BF06CA15 /* FlipCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30F6F9BBDC2D1542746E9E57 /* FlipCardView.swift */; };
+		5C6A8B03384E254135677AC3 /* StudySettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607E61BA204CC050FED65E7D /* StudySettingsSheet.swift */; };
+		5033DDE5872C0CCB0FDE21D0 /* CardEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFAE3B9B9D511C25B1646F1A /* CardEditorView.swift */; };
+		BD0D515D11CD776662AB9354 /* DeckDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A823A7119C2FA17D4181133 /* DeckDetailView.swift */; };
+		073B4B6665F691D9B6C14C5F /* DeckEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831908A6CEB3D7FBCFD8F7E9 /* DeckEditorView.swift */; };
+		ADDE97BE626F1E9DE02CD2C6 /* ImportCardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD5A6F3693DC0851AE6F8DB /* ImportCardsView.swift */; };
+		D5FEF13E8039EBB98D1ED346 /* BasicSortView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C0165D23973F45011AF0FAE /* BasicSortView.swift */; };
+		3EF480142C3323141EFA44AC /* ReviewModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A8BBD7E875EB53B5B06A65 /* ReviewModeView.swift */; };
+		320EEC8DC60E1C21826DF09C /* SRSSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E93CCC0CC96B99C4D96A6D58 /* SRSSessionView.swift */; };
+		AAA3D602500F8B2E988E875E /* StudyModeSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE8F27F0EB94E8AF7EE96EBB /* StudyModeSheets.swift */; };
+		681FD648E1FCB11F8D473EF7 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A16FEB6243A85AF0C3D2EF9 /* HomeView.swift */; };
+		8EDC4823C02CC1D20BE3C9CE /* LearnModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A9CC66AD9986D9B2A4B080C /* LearnModeView.swift */; };
+		81A45B631341F00F58CB2380 /* LearnSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 518291275F6DEB97FEC87703 /* LearnSession.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000001 /* Jady.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Jady.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5811B221D19A18FCF3F63CE0 /* JadyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JadyApp.swift; sourceTree = "<group>"; };
+		D40126822D0756BB2C22C0E3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		93BC1E687382744057E24FE9 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		3A1F064E5E5DC70CDB124A35 /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
+		14937A53AF016772BD6AB616 /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		5D6D0F2A7D8270A639AE3CA5 /* StudyDay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyDay.swift; sourceTree = "<group>"; };
+		EE241275438262C84A340675 /* StudySettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudySettings.swift; sourceTree = "<group>"; };
+		F2679A9E5EA39629C5EBD4A9 /* SRSEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SRSEngine.swift; sourceTree = "<group>"; };
+		E9EB333E81103BD12D055CB7 /* SRSSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SRSSession.swift; sourceTree = "<group>"; };
+		A65C43039E06DFA9DBD6F6F6 /* ImportParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportParser.swift; sourceTree = "<group>"; };
+		21A38D506AAFF3EE167B5511 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		2D2190A0A9A7BEF7D6655975 /* Appearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Appearance.swift; sourceTree = "<group>"; };
+		769552F5C28D73628FB9ECFB /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		17FCF187E56238044441D802 /* Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helpers.swift; sourceTree = "<group>"; };
+		1E60972804C022A4FA55FD16 /* AsteroidGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsteroidGame.swift; sourceTree = "<group>"; };
+		BB3F095A9F8E8FFD327EA037 /* AsteroidsGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsteroidsGameView.swift; sourceTree = "<group>"; };
+		AB17F578A2A216734ACA9195 /* CommonViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonViews.swift; sourceTree = "<group>"; };
+		30F6F9BBDC2D1542746E9E57 /* FlipCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlipCardView.swift; sourceTree = "<group>"; };
+		607E61BA204CC050FED65E7D /* StudySettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudySettingsSheet.swift; sourceTree = "<group>"; };
+		AFAE3B9B9D511C25B1646F1A /* CardEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardEditorView.swift; sourceTree = "<group>"; };
+		6A823A7119C2FA17D4181133 /* DeckDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckDetailView.swift; sourceTree = "<group>"; };
+		831908A6CEB3D7FBCFD8F7E9 /* DeckEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckEditorView.swift; sourceTree = "<group>"; };
+		2FD5A6F3693DC0851AE6F8DB /* ImportCardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportCardsView.swift; sourceTree = "<group>"; };
+		7C0165D23973F45011AF0FAE /* BasicSortView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasicSortView.swift; sourceTree = "<group>"; };
+		F0A8BBD7E875EB53B5B06A65 /* ReviewModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewModeView.swift; sourceTree = "<group>"; };
+		E93CCC0CC96B99C4D96A6D58 /* SRSSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SRSSessionView.swift; sourceTree = "<group>"; };
+		FE8F27F0EB94E8AF7EE96EBB /* StudyModeSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyModeSheets.swift; sourceTree = "<group>"; };
+		1A16FEB6243A85AF0C3D2EF9 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		6A9CC66AD9986D9B2A4B080C /* LearnModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnModeView.swift; sourceTree = "<group>"; };
+		518291275F6DEB97FEC87703 /* LearnSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnSession.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				DB0F6F37EBEB6EA094891243 /* Jady */,
+				AA0000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000001 /* Jady.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		101EDBBA62FD19420715F107 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5811B221D19A18FCF3F63CE0 /* JadyApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F279894B2C0244AB14D9678A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				93BC1E687382744057E24FE9 /* Card.swift */,
+				3A1F064E5E5DC70CDB124A35 /* Deck.swift */,
+				14937A53AF016772BD6AB616 /* SampleData.swift */,
+				5D6D0F2A7D8270A639AE3CA5 /* StudyDay.swift */,
+				EE241275438262C84A340675 /* StudySettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		01486D57E3EA244C877A814A /* SRS */ = {
+			isa = PBXGroup;
+			children = (
+				F2679A9E5EA39629C5EBD4A9 /* SRSEngine.swift */,
+				E9EB333E81103BD12D055CB7 /* SRSSession.swift */,
+			);
+			path = SRS;
+			sourceTree = "<group>";
+		};
+		3091E55AA65C983704253602 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A65C43039E06DFA9DBD6F6F6 /* ImportParser.swift */,
+				21A38D506AAFF3EE167B5511 /* SpeechService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		73004E0470839C831ECB888D /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				2D2190A0A9A7BEF7D6655975 /* Appearance.swift */,
+				769552F5C28D73628FB9ECFB /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		6E5144E6BC49F50DA57BA885 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				17FCF187E56238044441D802 /* Helpers.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		C7A10E1CFED943C943E46F28 /* Asteroids */ = {
+			isa = PBXGroup;
+			children = (
+				1E60972804C022A4FA55FD16 /* AsteroidGame.swift */,
+				BB3F095A9F8E8FFD327EA037 /* AsteroidsGameView.swift */,
+			);
+			path = Asteroids;
+			sourceTree = "<group>";
+		};
+		2C2860D6D1877D4DADDA93DA /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AB17F578A2A216734ACA9195 /* CommonViews.swift */,
+				30F6F9BBDC2D1542746E9E57 /* FlipCardView.swift */,
+				607E61BA204CC050FED65E7D /* StudySettingsSheet.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		E8A632317B30317075DBF083 /* Deck */ = {
+			isa = PBXGroup;
+			children = (
+				AFAE3B9B9D511C25B1646F1A /* CardEditorView.swift */,
+				6A823A7119C2FA17D4181133 /* DeckDetailView.swift */,
+				831908A6CEB3D7FBCFD8F7E9 /* DeckEditorView.swift */,
+				2FD5A6F3693DC0851AE6F8DB /* ImportCardsView.swift */,
+			);
+			path = Deck;
+			sourceTree = "<group>";
+		};
+		F4FC681E33202A0B59EC13E0 /* Flashcards */ = {
+			isa = PBXGroup;
+			children = (
+				7C0165D23973F45011AF0FAE /* BasicSortView.swift */,
+				F0A8BBD7E875EB53B5B06A65 /* ReviewModeView.swift */,
+				E93CCC0CC96B99C4D96A6D58 /* SRSSessionView.swift */,
+				FE8F27F0EB94E8AF7EE96EBB /* StudyModeSheets.swift */,
+			);
+			path = Flashcards;
+			sourceTree = "<group>";
+		};
+		D388A5DDD74A7E76A33F175C /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				1A16FEB6243A85AF0C3D2EF9 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		3EE48A51FA29BA2E724CB0E2 /* Learn */ = {
+			isa = PBXGroup;
+			children = (
+				6A9CC66AD9986D9B2A4B080C /* LearnModeView.swift */,
+				518291275F6DEB97FEC87703 /* LearnSession.swift */,
+			);
+			path = Learn;
+			sourceTree = "<group>";
+		};
+		D792C0B955B165029150ADCE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C7A10E1CFED943C943E46F28 /* Asteroids */,
+				2C2860D6D1877D4DADDA93DA /* Components */,
+				E8A632317B30317075DBF083 /* Deck */,
+				F4FC681E33202A0B59EC13E0 /* Flashcards */,
+				D388A5DDD74A7E76A33F175C /* Home */,
+				3EE48A51FA29BA2E724CB0E2 /* Learn */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DB0F6F37EBEB6EA094891243 /* Jady */ = {
+			isa = PBXGroup;
+			children = (
+				101EDBBA62FD19420715F107 /* App */,
+				D40126822D0756BB2C22C0E3 /* Assets.xcassets */,
+				F279894B2C0244AB14D9678A /* Models */,
+				01486D57E3EA244C877A814A /* SRS */,
+				3091E55AA65C983704253602 /* Services */,
+				73004E0470839C831ECB888D /* Theme */,
+				6E5144E6BC49F50DA57BA885 /* Utilities */,
+				D792C0B955B165029150ADCE /* Views */,
+			);
+			path = Jady;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000006 /* Jady */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000000B /* Build configuration list for PBXNativeTarget "Jady" */;
+			buildPhases = (
+				AA0000000000000000000007 /* Sources */,
+				AA0000000000000000000003 /* Frameworks */,
+				AA0000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Jady;
+			productName = Jady;
+			productReference = AA0000000000000000000001 /* Jady.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000009 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA0000000000000000000006 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AA000000000000000000000A /* Build configuration list for PBXProject "Jady" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				en,
+				Base,
+			);
+			mainGroup = AA0000000000000000000004;
+			productRefGroup = AA0000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000006 /* Jady */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73EC906678F06B0611143396 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8FF046448EBB975F84DA2F2 /* JadyApp.swift in Sources */,
+				CADEE777C2888D3953B338FF /* Card.swift in Sources */,
+				703DFFCBA0B0F62015C7419A /* Deck.swift in Sources */,
+				B6682F161470D7614D4E7F10 /* SampleData.swift in Sources */,
+				99CAD8E02E6EA93513B3379C /* StudyDay.swift in Sources */,
+				ED643470998C15E5AF2BA60E /* StudySettings.swift in Sources */,
+				E20ACAE8A991263C93B753E3 /* SRSEngine.swift in Sources */,
+				F6F07B2839D93BAFEAFBF0E6 /* SRSSession.swift in Sources */,
+				25062A7941CA1E4916DB5E20 /* ImportParser.swift in Sources */,
+				0781B904A0BD4A8A41E2711C /* SpeechService.swift in Sources */,
+				91A6C6BA9B2EF7AABF5EC000 /* Appearance.swift in Sources */,
+				1BCF6048F9EBCAAF971B521F /* Theme.swift in Sources */,
+				C7E976D8DFE9C4884BA06850 /* Helpers.swift in Sources */,
+				CCDA8D3844E204DC1FE80005 /* AsteroidGame.swift in Sources */,
+				DE3D09C5872323533E1F6029 /* AsteroidsGameView.swift in Sources */,
+				4F1C30682CF738C77B4641EB /* CommonViews.swift in Sources */,
+				DDB9985090F0D394BF06CA15 /* FlipCardView.swift in Sources */,
+				5C6A8B03384E254135677AC3 /* StudySettingsSheet.swift in Sources */,
+				5033DDE5872C0CCB0FDE21D0 /* CardEditorView.swift in Sources */,
+				BD0D515D11CD776662AB9354 /* DeckDetailView.swift in Sources */,
+				073B4B6665F691D9B6C14C5F /* DeckEditorView.swift in Sources */,
+				ADDE97BE626F1E9DE02CD2C6 /* ImportCardsView.swift in Sources */,
+				D5FEF13E8039EBB98D1ED346 /* BasicSortView.swift in Sources */,
+				3EF480142C3323141EFA44AC /* ReviewModeView.swift in Sources */,
+				320EEC8DC60E1C21826DF09C /* SRSSessionView.swift in Sources */,
+				AAA3D602500F8B2E988E875E /* StudyModeSheets.swift in Sources */,
+				681FD648E1FCB11F8D473EF7 /* HomeView.swift in Sources */,
+				8EDC4823C02CC1D20BE3C9CE /* LearnModeView.swift in Sources */,
+				81A45B631341F00F58CB2380 /* LearnSession.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Jady;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kazhymukanboris.Jady";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Jady;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kazhymukanboris.Jady";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA000000000000000000000A /* Build configuration list for PBXProject "Jady" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000000C /* Debug */,
+				AA000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000000000000000000B /* Build configuration list for PBXNativeTarget "Jady" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000000E /* Debug */,
+				AA000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000009 /* Project object */;
+}

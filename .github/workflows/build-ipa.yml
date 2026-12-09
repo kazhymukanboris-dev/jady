@@ -30,7 +30,7 @@ jobs:
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
             build 2>&1 | tee build.log | grep -E "error:|warning: .*deprecated|BUILD (SUCCEEDED|FAILED)" || true
-          grep -E "error:" build.log | head -40 | while read -r l; do echo "::error::${l:0:400}"; done
+          grep -E "error:" build.log | head -40 | while read -r l; do echo "::error::${l:0:400}"; done || true
           test -f build/Release-iphoneos/Jady.app/Jady
 
       - name: Inspect build
@@ -39,8 +39,8 @@ jobs:
           echo "::notice title=log-lines::$(wc -l < build.log)"
           echo "::notice title=app-contents::$(ls -la build/Release-iphoneos/Jady.app 2>&1 | tr '\n' ' ' | cut -c1-900)"
           echo "::notice title=binary::$(file build/Release-iphoneos/Jady.app/Jady 2>&1; ls -l build/Release-iphoneos/Jady.app/Jady 2>&1)"
-          grep -E "error:|CompileSwift|SwiftCompile|Ld " build.log | head -20 | while read -r l; do echo "::notice title=log::${l:0:300}"; done
-          tail -15 build.log | while read -r l; do echo "::notice title=tail::${l:0:300}"; done
+          grep -E "error:|CompileSwift|SwiftCompile|Ld " build.log | head -20 | while read -r l; do echo "::notice title=log::${l:0:300}"; done || true
+          tail -15 build.log | while read -r l; do echo "::notice title=tail::${l:0:300}"; done || true
 
       - name: Package IPA
         run: |

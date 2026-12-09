@@ -17,8 +17,9 @@ final class SRSSession {
 
     init(cards: [Card], newLimit: Int, now: Date = .now) {
         let plan = SRSSession.plan(for: cards, newLimit: newLimit, now: now)
-        queue = plan.due + plan.new
-        totalCount = queue.count
+        let initialQueue = plan.due + plan.new
+        totalCount = initialQueue.count
+        queue = initialQueue
     }
 
     var current: Card? { queue.first }

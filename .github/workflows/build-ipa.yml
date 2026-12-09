@@ -30,7 +30,8 @@ jobs:
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
             build 2>&1 | tee build.log | grep -E "error:|warning: .*deprecated|BUILD (SUCCEEDED|FAILED)" || true
-          test -d build/Release-iphoneos/Jady.app
+          grep -E "error:" build.log | head -40 | while read -r l; do echo "::error::${l:0:400}"; done
+          test -f build/Release-iphoneos/Jady.app/Jady
 
       - name: Inspect build
         if: always()
